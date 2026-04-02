@@ -1,0 +1,13 @@
+.
+├── input
+│   ├── input.tsv
+│   └── toc.tsv
+├── main.py
+├── output
+│   ├── final_results.tsv
+│   └── output.tsv
+├── README.md
+├── requirements.txt
+└── tree.txt
+
+3 directories, 8 files
